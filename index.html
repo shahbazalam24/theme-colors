@@ -1,63 +1,79 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Color Theme Examples</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+    }
+
+    .theme {
+      padding: 20px;
+      margin-bottom: 20px;
+      border-radius: 8px;
+    }
+
+    /* Light Theme */
+    .light-theme {
+      background-color: #f4f4f4;
+      color: #333;
+    }
+
+    .light-theme h2 {
+      color: #2c3e50;
+    }
+
+    /* Dark Theme */
+    .dark-theme {
+      background-color: #1e1e1e;
+      color: #ccc;
+    }
+
+    .dark-theme h2 {
+      color: #f39c12;
+    }
+
+    /* Nature Theme */
+    .nature-theme {
+      background-color: #e6f2e6;
+      color: #2f4f2f;
+    }
+
+    .nature-theme h2 {
+      color: #228B22;
+    }
+
+    /* Shared styling */
+    .theme h2 {
+      margin-top: 0;
+    }
+
+    .theme p {
+      line-height: 1.6;
+    }
+  </style>
 </head>
-<body bgcolor="pink">
-    <h2>Student Registration Form</h2>
-    <lable>Roll Number:</lable>
-    <input type="text"/><br><br>
-    <lable>Name:</lable>
-    <input type="text" name="firstname" placeholder="firstname"/>
-    <input type="text" name="lastname" placeholder="lastname"/><br><br>
-    <lable>Father Name:</lable>
-    <input type="text" name="fathername" placeholder="fathername"/><br><br>
-    <label>Date of birth :</label>
-        <input type="text" name="day" placeholder="Day">
-        -
-        <input type="text" name="month" placeholder="Month">
-        -
-        <input type="text" name="year" placeholder="Year">
-        (DD-MM-YYYY)
-        <br><br>
-        <label>Mobile no. :</label>
-        <input type="text" value="+91" size="2" readonly>
-        -
-        <input type="text" name="mobile"><br><br>
-        <lable>Email ID:</lable>
-    <input type="text" name="Email" placeholder="Enter your Email"/><br><br>
-    <lable>Password:</lable>
-    <input type="text" name="Password" placeholder="Enter Your Password"/><br><br>  
-    <lable>Gender:</lable>
-    <input type="radio" name="Gender" value="m"/>Male
-    <input type="radio" name="Gender" value="f"/>Female
-    <input type="radio" name="Gender" value="o"/>Others
-    <br><br>
-    <lable>Document:</lable>
-    <input type="checkbox" name="dept" value="CSE"/>CSE
-    <input type="checkbox" name="dept" value="IT"/>IT
-    <input type="checkbox" name="dept" value="ICE"/>ECE
-    <input type="checkbox" name="dept" value="CIVIL"/>Civil
-    <input type="checkbox" name="dept" value="MECH"/>MECH
-    <br><br>
-    <lable>Course:</lable>
-    <select name="Course">
-    <option>Select Current Course</option>
-    <option value="btech">BTECH</option>
-    <option value="mtech">MTECH</option>
-    <option value="bca">BCA</option>
-    <option value="mca">MCA</option>
-    <option value="IT">IT</option>
-    <option value="bsc">BSC</option>
-    </select><br><br>
-    <label>Student Photo:</label>
-    <input type="file"/><br><br>
-    <label>City:</label>
-    <input type="city"/><br><br>
-    <lable>Address:</lable>
-    <textarea name="Address" rows="2" cols="40"></textarea><br><br>
-    <input type="submit"/><br><br>
-</html>
+<body>
+
+  <h1>Color Theme Examples</h1>
+
+  <div class="theme light-theme">
+    <h2>Light Theme</h2>
+    <p>This is the light theme. It uses a light background with dark text for high readability in bright environments.</p>
+  </div>
+
+  <div class="theme dark-theme">
+    <h2>Dark Theme</h2>
+    <p>This is the dark theme. It uses a dark background with light text, which is easier on the eyes in low-light settings.</p>
+  </div>
+
+  <div class="theme nature-theme">
+    <h2>Nature Theme</h2>
+    <p>This is the nature theme. It uses soft greens and earth tones to create a calming, natural feel.</p>
+  </div>
+
 </body>
+</html>
